@@ -1,6 +1,6 @@
 #### ToDo
 
-During v2 development the following items were noted.
+While cleaning up the initial structure and creating the v2 build these were a couple of general enhancements I thought would make nice additions. 
 
 - [ ] provide sample js structures via feature branches 
 - [ ] research / update customizer capabilities 
